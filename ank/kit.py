@@ -19,11 +19,24 @@ spec.json fields:
   source    "Source: Eurostat, 2025" (optional, small line at bottom)
   cta       button text (default "Free consultation · WhatsApp")
   tag       top-right label, e.g. "MON · NEWS ANALYSIS"
+  section   which ANK division the topic belongs to; picks the logo and header line:
+            visa (immigration, visas, study abroad, residency permits) | property (real estate,
+            golden visa / residency by property) | legal (Turkish law, company registration, legal
+            services) | trade (import/export, international trade) | group (general company post)
 """
 import json, re, sys, html, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
 TEAL, DEEP, ORANGE, IVORY, MUTED = "#13265C", "#08142F", "#F26B1D", "#F5F1EA", "#AEB9D4"
+
+
+SECTIONS = {
+    "visa": ("logo_visa.png", "Immigration & Visa Services"),
+    "property": ("logo_property.png", "Property · Real Estate Intelligence"),
+    "legal": ("logo_legal.png", "Legal Services"),
+    "trade": ("logo_trade.png", "Trade · Import & Export"),
+    "group": ("logo.png", "International Business Group · Ankara"),
+}
 
 
 def esc(s):
@@ -60,7 +73,8 @@ def block(layout, items):
 def page(spec):
     import base64
     b64 = lambda f: base64.b64encode((HERE / f).read_bytes()).decode()
-    logo = "data:image/png;base64," + b64("logo.png")
+    logo_file, header_line = SECTIONS.get(spec.get("section", "group"), SECTIONS["group"])
+    logo = "data:image/png;base64," + b64(logo_file)
     fr, fb = b64("fonts/Vazirmatn-Regular.ttf"), b64("fonts/Vazirmatn-Bold.ttf")
     fa = f'<p class="fa">{esc(spec["fa"])}</p>' if spec.get("fa") else ""
     sub = f'<p class="sub">{esc(spec["subtitle"])}</p>' if spec.get("subtitle") else ""
@@ -109,7 +123,7 @@ h1{{font-family:'Inter Display',Inter,sans-serif;font-weight:800;font-size:68px;
 .ft .web b{{color:{IVORY};font-size:25px}}
 </style></head><body><div class="wrap">
 <div class="hd"><img src="{logo}"><div><div class="nm">ANK CONSULT</div>
-<div class="sm">International Business Group · Ankara</div></div>
+<div class="sm">{esc(header_line)}</div></div>
 <div class="tag">{esc(spec.get('tag',''))}</div></div>
 <div class="kick">{esc(spec.get('kicker',''))}</div>
 <h1>{esc(spec['title'])}</h1>{sub}{fa}
