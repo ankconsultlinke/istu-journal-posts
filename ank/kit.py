@@ -23,7 +23,7 @@ spec.json fields:
 import json, re, sys, html, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
-TEAL, DEEP, ORANGE, IVORY, MUTED = "#0F4C5C", "#0A2E38", "#F26B1D", "#F5F1EA", "#A9C3C8"
+TEAL, DEEP, ORANGE, IVORY, MUTED = "#13265C", "#08142F", "#F26B1D", "#F5F1EA", "#AEB9D4"
 
 
 def esc(s):
@@ -71,10 +71,10 @@ def page(spec):
 @font-face{{font-family:Vaz;src:url(data:font/ttf;base64,{fb});font-weight:700}}
 *{{box-sizing:border-box;margin:0;padding:0}}
 body{{width:1080px;height:1350px;font-family:Inter,sans-serif;color:{IVORY};
- background:radial-gradient(circle at 85% 8%,#16677a 0,{TEAL} 35%,{DEEP} 100%);overflow:hidden}}
+ background:radial-gradient(circle at 85% 8%,#22397a 0,{TEAL} 35%,{DEEP} 100%);overflow:hidden}}
 .wrap{{position:absolute;inset:0;padding:64px 76px;display:flex;flex-direction:column}}
 .hd{{display:flex;align-items:center;gap:20px;padding-bottom:26px;border-bottom:2px solid rgba(242,107,29,.55)}}
-.hd img{{width:96px;height:96px;border-radius:50%;background:#fff;object-fit:contain}}
+.hd img{{width:116px;height:116px;border-radius:50%;background:#fff;object-fit:contain}}
 .hd .nm{{font-weight:800;font-size:27px;letter-spacing:2px}}
 .hd .sm{{font-size:18px;color:{MUTED};margin-top:4px}}
 .hd .tag{{margin-left:auto;color:{ORANGE};font-weight:700;font-size:19px;letter-spacing:2.5px}}
