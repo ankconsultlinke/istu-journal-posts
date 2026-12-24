@@ -99,6 +99,7 @@ def main(spec, out):
     for q in w.pages:
         for box in (q.mediabox, q.cropbox): box.lower_left = (0, float(q.mediabox.top) - 1011.5)
     w.write(str(out))
+    out.with_suffix(".pdf.b64").write_text(base64.b64encode(out.read_bytes()).decode())  # the Zapier publisher reads this copy
     prev = out.with_name(out.stem + "_preview.png")
     n = len(PdfReader(out).pages)
     subprocess.run(["pdftoppm", "-r", "32", "-png", str(out), str(out.with_suffix("")) + "_t"], check=True)
