@@ -1,0 +1,249 @@
+{
+ "note": "Journal page queue. Take the first todo item; after posting set status done + date + post_urn.",
+ "items": [
+  {
+   "id": "P01",
+   "type": "prebuilt",
+   "brief": "Welcome / journal intro",
+   "status": "done",
+   "date": "2026-11-29",
+   "posted": true
+  },
+  {
+   "id": "P02",
+   "type": "prebuilt",
+   "brief": "Meet the Editor-in-Chief",
+   "status": "done",
+   "date": "2026-11-30",
+   "posted": true
+  },
+  {
+   "id": "P03",
+   "type": "prebuilt",
+   "brief": "Inside Vol. 1 No. 1",
+   "status": "done",
+   "date": "2026-12-01",
+   "posted": true
+  },
+  {
+   "id": "P04",
+   "type": "prebuilt",
+   "brief": "Research spotlight: Gen Z online impulse buying (Vol.1 No.1)",
+   "status": "done",
+   "date": "2026-12-02",
+   "posted": true
+  },
+  {
+   "id": "P05",
+   "type": "prebuilt",
+   "brief": "Open debate: AI-assisted research — same standards?",
+   "status": "done",
+   "date": "2026-12-07",
+   "posted": true
+  },
+  {
+   "id": "P06",
+   "type": "prebuilt",
+   "brief": "Book: The Marketing City (M-City Model)",
+   "status": "done",
+   "date": "2026-12-08",
+   "posted": true
+  },
+  {
+   "id": "P07",
+   "type": "prebuilt",
+   "brief": "Editor's desk: 6 reasons for desk rejection",
+   "status": "done",
+   "date": "2026-12-09",
+   "posted": true
+  },
+  {
+   "id": "P08",
+   "type": "prebuilt",
+   "brief": "Then & now: knowledge management & service quality in insurance (2013 ↔ 2026)",
+   "status": "done",
+   "date": "2026-12-10",
+   "posted": true
+  },
+  {
+   "id": "P09",
+   "type": "prebuilt",
+   "brief": "Research spotlight: technology commercialization (2015 book, 2011–12 papers)",
+   "status": "done",
+   "date": "2026-12-11",
+   "posted": true
+  },
+  {
+   "id": "P10",
+   "type": "prebuilt",
+   "brief": "Call for papers",
+   "status": "done",
+   "date": "2026-12-12",
+   "posted": true
+  },
+  {
+   "id": "T11",
+   "type": "research",
+   "brief": "Keshavarzi 2014, 'A survey of opportunities and challenges of foreign investment in Iran (case: East Azerbaijan Province)', IJARBSS 4(3) 103–115, doi:10.6007/IJARBSS/v4-i3/683. Hook: why do investors hesitate — and what would change their mind?",
+   "status": "done",
+   "date": "2026-12-13",
+   "posted": true
+  },
+  {
+   "id": "T12",
+   "type": "author_tip",
+   "brief": "How to write an abstract an editor reads to the end: problem, gap, method, finding, contribution.",
+   "status": "done",
+   "date": "2026-12-14",
+   "posted": true
+  },
+  {
+   "id": "T13",
+   "type": "research",
+   "brief": "Keshavarzi 2014, 'Prioritization and ranking problems of exporting Iranian saffron', IJARBSS 4(3) 231–238. Hook: the world's 'red gold' — why is exporting it so hard?",
+   "status": "done",
+   "date": "2026-12-15",
+   "posted": true
+  },
+  {
+   "id": "T14",
+   "type": "journal",
+   "brief": "What open access means for authors and readers of this journal: free to read, wider reach, citations. Use only facts on the journal site (check the CC Licences & Copyright page).",
+   "status": "done",
+   "date": "2026-12-16",
+   "posted": false
+  },
+  {
+   "id": "T15",
+   "type": "debate",
+   "brief": "Should peer reviewers be paid? Three positions, vote in comments.",
+   "status": "done",
+   "date": "2026-12-17",
+   "posted": true
+  },
+  {
+   "id": "T16",
+   "type": "research",
+   "brief": "Keshavarzi 2014, 'Evaluating the effectiveness of information channels in communicating strategy to employees (case: Tabriz Municipality)', International Journal of Current Life Sciences 4(12). Hook: does your team actually know the strategy?",
+   "status": "done",
+   "date": "2026-12-18",
+   "posted": true
+  },
+  {
+   "id": "T17",
+   "type": "author_tip",
+   "brief": "How to respond to reviewer comments: a response letter that gets papers accepted.",
+   "status": "done",
+   "date": "2026-12-21",
+   "posted": true
+  },
+  {
+   "id": "T18",
+   "type": "research",
+   "brief": "Hormuz, Yousefi & Keshavarzi 2013, 'Effects of bank image on entrepreneurial service quality, satisfaction and customer loyalty' (Journal of Marketing Management 7(17), Persian). Hook: would you stay with a bank because of its image?",
+   "status": "done",
+   "date": "2026-12-22",
+   "posted": false
+  },
+  {
+   "id": "T19",
+   "type": "fresh_news",
+   "brief": "A verified, current development (last 2–3 weeks) in research integrity, AI in academic publishing, open science or peer review, from a reputable source; frame as a question for researchers.",
+   "status": "done",
+   "date": "2026-12-23",
+   "posted": true
+  },
+  {
+   "id": "T20",
+   "type": "research",
+   "brief": "Then & now: trust in internet banking — Keshavarzi, Naderkhani & Zahedi 2014 conference paper ↔ Erdal Dursun, Vol. 1 No. 1 (2026).",
+   "status": "done",
+   "date": "2026-12-24",
+   "posted": true
+  },
+  {
+   "id": "T21",
+   "type": "author_tip",
+   "brief": "Title and keywords: how to make your paper findable in search engines and databases.",
+   "status": "todo"
+  },
+  {
+   "id": "T22",
+   "type": "research",
+   "brief": "Then & now: emotional intelligence — Keshavarzi, Vafaei & Aghaei 2013 (EI and HR productivity, Asia Insurance) ↔ Mehmet Eray Metin, Vol. 1 No. 1 (2026), EI and service quality.",
+   "status": "todo"
+  },
+  {
+   "id": "T23",
+   "type": "journal",
+   "brief": "Spotlight on the subject area Sports & Health Sciences: what kinds of studies we welcome (experimental, clinical, computational, behavioral, policy). Invite submissions.",
+   "status": "todo"
+  },
+  {
+   "id": "T24",
+   "type": "debate",
+   "brief": "Is interdisciplinary research rewarded or punished in academic careers? Vote in comments.",
+   "status": "todo"
+  },
+  {
+   "id": "T25",
+   "type": "research",
+   "brief": "Keshavarzi & Ahmadi 2013, 'The relationship between in-service training of employees and service quality (case: Islamic Azad University of Shahrood)'. Hook: does training actually show up in service?",
+   "status": "todo"
+  },
+  {
+   "id": "T26",
+   "type": "fresh_news",
+   "brief": "A verified, current trend in digital health, AI in healthcare or health technology research, from a reputable source; ask what researchers should study next.",
+   "status": "todo"
+  },
+  {
+   "id": "T27",
+   "type": "research",
+   "brief": "City branding: urban marketing strategies based on investment in Tabriz city branding (research assistant project) and the M-City Model from The Marketing City. Hook: what makes a city investable?",
+   "status": "todo"
+  },
+  {
+   "id": "T28",
+   "type": "author_tip",
+   "brief": "Research ethics and the journal's mandatory documents: what to prepare before you submit (check the site's Mandatory Documents and Publication Ethics pages).",
+   "status": "todo"
+  },
+  {
+   "id": "T29",
+   "type": "research",
+   "brief": "Perceived competitive advantage and export performance of firms (exporting firms of East Azerbaijan) — research assistant project. Hook: is 'being better' enough to export?",
+   "status": "todo"
+  },
+  {
+   "id": "T30",
+   "type": "journal",
+   "brief": "Call for papers reminder: check the journal site for the current/next issue; feature any new issue first. Include submission link.",
+   "status": "todo"
+  },
+  {
+   "id": "T31",
+   "type": "research",
+   "brief": "Keshavarzi, Grivani & Ghods Mofidi 2014, 'Factors affecting impulse buying behavior of customers of convenience store chains in East Azerbaijan' — offline vs online impulse buying (link to the Gen Z article).",
+   "status": "todo"
+  },
+  {
+   "id": "T32",
+   "type": "spotlight_engineering",
+   "brief": "Spotlight on the subject area Engineering Sciences: invite submissions; mention supply chain and information security (Vol. 1 article by Ramazani Ali).",
+   "status": "todo"
+  },
+  {
+   "id": "T33",
+   "type": "research",
+   "brief": "Keshavarzi 2013, 'The effective knowledge management infrastructure and its relationship with service quality in insurance companies' deeper dive: what 'infrastructure' means — people, culture, technology.",
+   "status": "todo"
+  },
+  {
+   "id": "T34",
+   "type": "debate",
+   "brief": "Preprints before peer review: speed for science or risk for trust? Vote in comments.",
+   "status": "todo"
+  }
+ ]
+}
