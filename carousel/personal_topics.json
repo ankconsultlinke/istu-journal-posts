@@ -1,0 +1,18 @@
+{"rules":"take the first todo item; after posting set status done + date + post_urn. Pillars rotate: editor / research / practice.",
+"items":[
+{"id":1,"pillar":"editor","status":"todo","topic":"Five questions an abstract must answer before an editor opens the full manuscript"},
+{"id":2,"pillar":"research","status":"todo","topic":"Why Generation Z buys on impulse online: the S-O-R framework explained simply (talk at IES 2025, Presov)"},
+{"id":3,"pillar":"practice","status":"todo","topic":"ICREDM 2027 in Ankara: how to turn a real estate idea into a strong conference abstract before the 15 January 2027 deadline (skip after that date)"},
+{"id":4,"pillar":"editor","status":"todo","topic":"Desk rejection is mostly about fit: a pre-submission checklist"},
+{"id":5,"pillar":"research","status":"todo","topic":"From commodity to brand: what the saffron export problem teaches marketers (paper of 2014)"},
+{"id":6,"pillar":"practice","status":"todo","topic":"Visa type first, country second: how to think about a relocation decision (general framework, only officially verified facts)"},
+{"id":7,"pillar":"editor","status":"todo","topic":"How to answer a hostile reviewer without losing the paper"},
+{"id":8,"pillar":"research","status":"todo","topic":"Can a city be marketed like a brand? The basics of city branding and its limits"},
+{"id":9,"pillar":"practice","status":"todo","topic":"Market entry on paper vs in reality: questions to ask before registering a company abroad"},
+{"id":10,"pillar":"editor","status":"todo","topic":"Using AI tools in academic writing: what to disclose and what to keep human"},
+{"id":11,"pillar":"research","status":"todo","topic":"Why university inventions stall before the market: technology transfer barriers"},
+{"id":12,"pillar":"practice","status":"todo","topic":"Location, title, exit: a simple framework for evaluating property abroad (education, not investment advice)"},
+{"id":13,"pillar":"editor","status":"todo","topic":"Choosing a journal: signals of a trustworthy open access journal"},
+{"id":14,"pillar":"research","status":"todo","topic":"Knowledge management and service quality in insurance: why knowledge gets lost (paper of 2013)"},
+{"id":15,"pillar":"practice","status":"todo","topic":"What a clear service process does for client trust in consulting"}
+]}

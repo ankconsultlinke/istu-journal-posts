@@ -1,0 +1,7 @@
+{"brand":"personal","slides":[
+{"type":"cover","kicker":"Notes from an editor's desk","title":"Your abstract gets read [[first]]. Often, only it does.","sub":"Five questions I look for as an Editor-in-Chief before I open the full manuscript."},
+{"type":"point","n":"1","title":"What is the problem?","text":"One sentence on the real-world or scholarly problem. If it needs three sentences, the focus is still too wide."},
+{"type":"point","n":"2","title":"What is still unknown?","text":"Name the gap directly. Saying that few studies exist is weaker than saying what nobody has tested yet."},
+{"type":"list","title":"Then make the [[method]] visible","items":["Design: what kind of study is it?","Sample: who or what, and how many?","Data: where does it come from?","Analysis: which technique answers the question?"]},
+{"type":"compare","title":"State the finding. Don't promise it.","a":{"name":"Weak","points":["Results are discussed.","Implications are presented."]},"b":{"name":"Strong","points":["Names the main result.","Says who should act on it."]}},
+{"type":"end","title":"Which of these do you find [[hardest]] to write?","text":"Tell me the number and why."}]}
