@@ -94,8 +94,12 @@ def main(spec, out):
         bad = pg.evaluate("""()=>[...document.querySelectorAll('section')].map((s,i)=>{const m=s.querySelector('main'),r=m.getBoundingClientRect();
           return [...m.querySelectorAll('*')].some(x=>{const q=x.getBoundingClientRect();return q.bottom>r.bottom-8||q.top<r.top+8||q.right>r.right+2})?i+1:0}).filter(Boolean)""")
         pg.pdf(path=str(out), width="1080px", height="1350px", print_background=True); br.close()
+    from pypdf import PdfReader, PdfWriter
+    w = PdfWriter(clone_from=str(out))  # trim the rounding hairline at the bottom edge
+    for q in w.pages:
+        for box in (q.mediabox, q.cropbox): box.lower_left = (0, float(q.mediabox.top) - 1011.5)
+    w.write(str(out))
     prev = out.with_name(out.stem + "_preview.png")
-    from pypdf import PdfReader
     n = len(PdfReader(out).pages)
     subprocess.run(["pdftoppm", "-r", "32", "-png", str(out), str(out.with_suffix("")) + "_t"], check=True)
     from PIL import Image
